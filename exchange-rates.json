@@ -1,10 +1,314 @@
 {
   "rates": [
     {
-      "currency": "오류",
-      "baseRate": "데이터 업데이트 실패"
+      "currency": "USD 미국",
+      "baseRate": "1,334.70",
+      "change": "2.90",
+      "changeDirection": "하락",
+      "changeRate": "-0.22",
+      "cashBuy": "1,358.05",
+      "cashSell": "1,311.35",
+      "send": "1,347.60",
+      "receive": "1,321.80"
+    },
+    {
+      "currency": "JPY 일본",
+      "baseRate": "824.19",
+      "change": "3.43",
+      "changeDirection": "하락",
+      "changeRate": "-0.41",
+      "cashBuy": "838.61",
+      "cashSell": "809.77",
+      "send": "832.18",
+      "receive": "816.20"
+    },
+    {
+      "currency": "EUR 유럽",
+      "baseRate": "1,426.66",
+      "change": "4.71",
+      "changeDirection": "하락",
+      "changeRate": "-0.33",
+      "cashBuy": "1,454.90",
+      "cashSell": "1,398.42",
+      "send": "1,440.92",
+      "receive": "1,412.40"
+    },
+    {
+      "currency": "CNY 중국",
+      "baseRate": "199.71",
+      "change": "0.30",
+      "changeDirection": "상승",
+      "changeRate": "0.15",
+      "cashBuy": "211.69",
+      "cashSell": "189.73",
+      "send": "201.70",
+      "receive": "197.72"
+    },
+    {
+      "currency": "HKD 홍콩",
+      "baseRate": "170.28",
+      "change": "0.47",
+      "changeDirection": "하락",
+      "changeRate": "-0.28",
+      "cashBuy": "173.66",
+      "cashSell": "166.90",
+      "send": "171.98",
+      "receive": "168.58"
+    },
+    {
+      "currency": "GBP 영국",
+      "baseRate": "1,704.95",
+      "change": "6.51",
+      "changeDirection": "하락",
+      "changeRate": "-0.38",
+      "cashBuy": "1,738.87",
+      "cashSell": "1,671.03",
+      "send": "1,721.99",
+      "receive": "1,687.91"
+    },
+    {
+      "currency": "CHF 스위스",
+      "baseRate": "1,543.01",
+      "change": "3.26",
+      "changeDirection": "하락",
+      "changeRate": "-0.21",
+      "cashBuy": "1,573.71",
+      "cashSell": "1,512.31",
+      "send": "1,558.44",
+      "receive": "1,527.58"
+    },
+    {
+      "currency": "CAD 캐나다",
+      "baseRate": "929.78",
+      "change": "2.57",
+      "changeDirection": "하락",
+      "changeRate": "-0.28",
+      "cashBuy": "948.28",
+      "cashSell": "911.28",
+      "send": "939.07",
+      "receive": "920.49"
+    },
+    {
+      "currency": "AUD 호주",
+      "baseRate": "869.82",
+      "change": "0.16",
+      "changeDirection": "하락",
+      "changeRate": "-0.02",
+      "cashBuy": "887.12",
+      "cashSell": "852.52",
+      "send": "878.51",
+      "receive": "861.13"
+    },
+    {
+      "currency": "NZD 뉴질랜드",
+      "baseRate": "718.87",
+      "change": "1.90",
+      "changeDirection": "하락",
+      "changeRate": "-0.26",
+      "cashBuy": "733.17",
+      "cashSell": "704.57",
+      "send": "726.05",
+      "receive": "711.69"
+    },
+    {
+      "currency": "SEK 스웨덴",
+      "baseRate": "127.10",
+      "change": "0.16",
+      "changeDirection": "하락",
+      "changeRate": "-0.13",
+      "cashBuy": "130.27",
+      "cashSell": "123.93",
+      "send": "128.37",
+      "receive": "125.83"
+    },
+    {
+      "currency": "DKK 덴마크",
+      "baseRate": "190.87",
+      "change": "0.62",
+      "changeDirection": "하락",
+      "changeRate": "-0.32",
+      "cashBuy": "195.64",
+      "cashSell": "186.10",
+      "send": "192.77",
+      "receive": "188.97"
+    },
+    {
+      "currency": "NOK 노르웨이",
+      "baseRate": "134.21",
+      "change": "0.65",
+      "changeDirection": "하락",
+      "changeRate": "-0.48",
+      "cashBuy": "137.56",
+      "cashSell": "130.86",
+      "send": "135.55",
+      "receive": "132.87"
+    },
+    {
+      "currency": "SAR 사우디아라비아",
+      "baseRate": "355.75",
+      "change": "0.86",
+      "changeDirection": "하락",
+      "changeRate": "-0.24",
+      "cashBuy": "373.53",
+      "cashSell": "330.85",
+      "send": "359.30",
+      "receive": "352.20"
+    },
+    {
+      "currency": "KWD 쿠웨이트",
+      "baseRate": "4,304.10",
+      "change": "9.35",
+      "changeDirection": "하락",
+      "changeRate": "-0.22",
+      "cashBuy": "4,562.34",
+      "cashSell": "3,959.78",
+      "send": "4,347.14",
+      "receive": "4,261.06"
+    },
+    {
+      "currency": "BHD 바레인",
+      "baseRate": "3,540.04",
+      "change": "8.06",
+      "changeDirection": "하락",
+      "changeRate": "-0.23",
+      "cashBuy": "3,752.44",
+      "cashSell": "3,256.84",
+      "send": "3,575.44",
+      "receive": "3,504.64"
+    },
+    {
+      "currency": "AED 아랍에미리트",
+      "baseRate": "363.40",
+      "change": "0.80",
+      "changeDirection": "하락",
+      "changeRate": "-0.22",
+      "cashBuy": "381.57",
+      "cashSell": "337.97",
+      "send": "367.03",
+      "receive": "359.77"
+    },
+    {
+      "currency": "THB 태국",
+      "baseRate": "39.32",
+      "change": "0.05",
+      "changeDirection": "상승",
+      "changeRate": "0.13",
+      "cashBuy": "41.66",
+      "cashSell": "36.57",
+      "send": "39.71",
+      "receive": "38.93"
+    },
+    {
+      "currency": "SGD 싱가포르",
+      "baseRate": "1,027.25",
+      "change": "0.84",
+      "changeDirection": "하락",
+      "changeRate": "-0.08",
+      "cashBuy": "1,047.79",
+      "cashSell": "1,006.71",
+      "send": "1,037.52",
+      "receive": "1,016.98"
+    },
+    {
+      "currency": "IDR 인도네시아",
+      "baseRate": "7.24",
+      "change": "0.02",
+      "changeDirection": "하락",
+      "changeRate": "-0.28",
+      "cashBuy": "7.81",
+      "cashSell": "6.45",
+      "send": "7.31",
+      "receive": "7.17"
+    },
+    {
+      "currency": "INR 인도",
+      "baseRate": "14.37",
+      "change": "0.05",
+      "changeDirection": "하락",
+      "changeRate": "-0.35",
+      "cashBuy": "15.66",
+      "cashSell": "13.08",
+      "send": "14.51",
+      "receive": "14.23"
+    },
+    {
+      "currency": "MYR 말레이시아",
+      "baseRate": "320.92",
+      "change": "0.58",
+      "changeDirection": "상승",
+      "changeRate": "0.18",
+      "cashBuy": "340.17",
+      "cashSell": "295.25",
+      "send": "324.12",
+      "receive": "317.72"
+    },
+    {
+      "currency": "PKR 파키스탄",
+      "baseRate": "4.83",
+      "change": "0.01",
+      "changeDirection": "하락",
+      "changeRate": "-0.21",
+      "cashBuy": "5.21",
+      "cashSell": "4.45",
+      "send": "4.87",
+      "receive": "4.79"
+    },
+    {
+      "currency": "BDT 방글라데시",
+      "baseRate": "10.68",
+      "change": "0.01",
+      "changeDirection": "하락",
+      "changeRate": "-0.09",
+      "cashBuy": "11.53",
+      "cashSell": "9.83",
+      "send": "10.78",
+      "receive": "10.58"
+    },
+    {
+      "currency": "PHP 필리핀",
+      "baseRate": "20.84",
+      "change": "0.02",
+      "changeDirection": "하락",
+      "changeRate": "-0.10",
+      "cashBuy": "22.92",
+      "cashSell": "19.39",
+      "send": "21.04",
+      "receive": "20.64"
+    },
+    {
+      "currency": "EGP 이집트",
+      "baseRate": "24.76",
+      "change": "0.09",
+      "changeDirection": "하락",
+      "changeRate": "-0.36",
+      "cashBuy": "26.74",
+      "cashSell": "23.03",
+      "send": "25.00",
+      "receive": "24.52"
+    },
+    {
+      "currency": "MXN 멕시코",
+      "baseRate": "67.03",
+      "change": "0.09",
+      "changeDirection": "하락",
+      "changeRate": "-0.36",
+      "cashBuy": "72.39",
+      "cashSell": "61.67",
+      "send": "67.70",
+      "receive": "66.36"
+    },
+    {
+      "currency": "BND 브루나이",
+      "baseRate": "1,025.71",
+      "change": "2.38",
+      "changeDirection": "하락",
+      "changeRate": "-0.23",
+      "cashBuy": "1,066.73",
+      "cashSell": "964.17",
+      "send": "1,035.96",
+      "receive": "1,015.46"
     }
   ],
-  "date": "N/A",
-  "round": "N/A"
+  "date": "2026년12월24일",
+  "round": "248"
 }
